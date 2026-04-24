@@ -224,3 +224,6 @@ fabric.properties
 cache/
 output/
 notebooks/*.jpg
+# Claude Code
+.claude/worktrees/
+CHECKPOINT.md
